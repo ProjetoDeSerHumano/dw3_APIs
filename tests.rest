@@ -1,0 +1,27 @@
+### Criar Sala
+POST http://localhost:40000/api/salas
+Content-Type: application/json
+
+{
+  "descricao": "Sala 101",
+  "localizacao": "Bloco A",
+  "capacidade": 30
+}
+
+### Listar todas as salas
+GET http://localhost:40000/api/salas
+
+### Buscar sala por ID
+GET http://localhost:40000/api/salas/1
+
+### Atualizar sala
+PUT http://localhost:40000/api/salas/1
+Content-Type: application/json
+
+{
+  "descricao": "Sala 101 - Renovada",
+  "capacidade": 35
+}
+
+### Deletar sala
+DELETE http://localhost:40000/api/salas/1

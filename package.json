@@ -1,0 +1,13 @@
+{
+  "name": "sala-api",
+  "version": "1.0.0",
+  "description": "API de CRUD de salas de aula",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
